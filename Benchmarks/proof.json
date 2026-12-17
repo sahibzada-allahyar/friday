@@ -1,0 +1,66 @@
+{
+  "duration": 9900,
+  "pace": 1,
+  "events": [
+    {
+      "at": 250,
+      "text": "type Agenda for Thursday\nConfirm venue and send directions."
+    },
+    {
+      "at": 1030,
+      "text": "show me the Pin button"
+    },
+    {
+      "at": 1550,
+      "text": "add a note saying Pin this draft to keep it at the top."
+    },
+    {
+      "at": 2090,
+      "control": "proof"
+    },
+    {
+      "at": 2900,
+      "text": "make the background of the text green"
+    },
+    {
+      "at": 3200,
+      "text": "make the text black"
+    },
+    {
+      "at": 3410,
+      "text": "make it bigger"
+    },
+    {
+      "at": 3700,
+      "control": "proof"
+    },
+    {
+      "at": 4320,
+      "text": "click it"
+    },
+    {
+      "at": 4580,
+      "control": "proof"
+    },
+    {
+      "at": 5220,
+      "text": "clear drawings"
+    },
+    {
+      "at": 5530,
+      "control": "proof"
+    },
+    {
+      "at": 6000,
+      "text": "click Send"
+    },
+    {
+      "at": 8340,
+      "control": "proof"
+    },
+    {
+      "at": 9100,
+      "control": "stop"
+    }
+  ]
+}

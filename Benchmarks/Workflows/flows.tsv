@@ -1,0 +1,208 @@
+id	app	effect	request	start	route	proof	stop	status
+finder-1	finder	open	Open Finder	Another app frontmost	Running apps > Finder	Finder is frontmost	Multiple copies	proposed
+finder-2	finder	find	Find Brief.pdf in Downloads	Downloads contains sample folder	Downloads > Brief.pdf	Selected path ends in Downloads/Brief.pdf	Same name outside Downloads	proposed
+finder-3	finder	find	Show me the Launch folder in Documents	Two Finder windows	Documents > Launch	Window path is Documents/Launch	Folder missing or aliased elsewhere	proposed
+safari-1	safari	switch	Switch to Safari	Safari running in background	Running apps > Safari	Same Safari process foreground	No running match	proposed
+safari-2	safari	find	Go back to the Launch brief tab in Safari	Two windows with tabs	Window > tab overview > Launch brief	Active title and fixture URL match	Duplicate tab titles	proposed
+safari-3	safari	guide	Show me how to bookmark this page	Article tab frontmost	Bookmarks > Add Bookmark	Relevant menu item identified	Page changed	proposed
+textedit-1	textedit	open	Open TextEdit	One installed copy closed	Applications > TextEdit	Resolved copy is frontmost	Copy changed during launch	proposed
+textedit-2	textedit	find	Go back to Agenda.txt in TextEdit	Two open documents	Window > Agenda.txt	Focused document path matches fixture	Two Agenda.txt windows	proposed
+textedit-3	textedit	guide	Where do I change the font in TextEdit?	Plain text document	Format > Font > Show Fonts	Font command identified	Dialog covers document	proposed
+preview-1	preview	switch	Switch to Preview	Preview running behind Finder	Running apps > Preview	Original Preview process active	Process quit	proposed
+preview-2	preview	find	Show page 3 of Brief.pdf in Preview	Two PDFs open	Window > Brief.pdf > thumbnails > page 3	Document path and page 3 visible	Document changed or too short	proposed
+preview-3	preview	guide	Where can I annotate this PDF?	PDF frontmost	Toolbar > Markup	Markup control identified	Document locked	proposed
+notes-1	notes	open	Open Notes	One installed copy	Applications > Notes	Notes process frontmost	Protected dialog	proposed
+notes-2	notes	find	Find Packing in my On My Mac notes	Two accounts with folders	On My Mac > search > Packing	Local account and note heading match	Locked or duplicate note	proposed
+notes-3	notes	guide	Show me how to make a checklist in Notes	Editable sample note	Note toolbar > Checklist	Checklist control located	Shared read-only note	proposed
+mail-1	mail	find	Find the itinerary in my Demo inbox	Two inboxes	Demo > Inbox > search > itinerary	Demo inbox filter and subject visible	Several matching senders	proposed
+mail-2	mail	draft	Draft an email to sam@example.com about Friday	Demo account selected	Demo > recipient > Takeoff preview	Address and Friday topic in preview	Sender account uncertain	proposed
+calendar-1	calendar	find	Show my Launch review next Monday	Week view	Next Monday > Launch review	Date and event title match	Time zone uncertain	proposed
+calendar-2	calendar	guide	Where can I invite someone in Calendar?	Sample event open	Event details > invitees	Invitee control located	Cannot edit calendar	proposed
+reminders-1	reminders	find	Find Book flights in Travel	Several lists	Travel > Book flights	List and reminder title match	Duplicate in same list	proposed
+reminders-2	reminders	find	Show today's reminders	Sidebar visible	Smart lists > Today	Today list selected	Wrong date	proposed
+messages-1	messages	find	Find the Hiking group in Messages	Read sample threads	Search > Hiking	Group title and members match	Same name on two groups	proposed
+messages-2	messages	draft	Message Sam saying open Safari	One synthetic Sam	Messages > Sam > Takeoff preview	Literal open Safari visible in preview	Recipient changed	proposed
+facetime-1	facetime	find	Find my last call with Sam in FaceTime	Sample recents	Recents > Sam	Most recent matching row visible	Unknown caller identity	proposed
+facetime-2	facetime	guide	Show me where to create a FaceTime link	FaceTime idle	FaceTime > Create Link	Link control identified	Call in progress	proposed
+contacts-1	contacts	find	Find Ada North in Contacts	Demo account	Demo > search > Ada North	Matching card header visible	Two cards share the name	proposed
+contacts-2	contacts	guide	Where can I edit this contact?	Sample card selected	Contact card > Edit	Edit control identified	Selected card changed	proposed
+maps-1	maps	find	Find the Studio in my saved places	Synthetic saved places	Library > Places > Studio	Saved Studio address matches	Multiple saved studios	proposed
+maps-2	maps	guide	Where do I get directions in Maps?	Place card open	Place card > Directions	Directions control identified	Place changed	proposed
+photos-1	photos	find	Show the Coast album in Photos	Sample library	Albums > Coast	Album name and fixture thumbnail visible	Shared and local names collide	proposed
+photos-2	photos	guide	Where do I crop this photo?	Sample photo open	Edit > Crop	Crop tool described	Wrong photo	proposed
+music-1	music	find	Find the Focus playlist in Music	Local sample library	Playlists > Focus	Playlist title visible and playback unchanged	Several matching playlists	proposed
+music-2	music	guide	Show me where to queue this album	Album selected	Album menu > Play Next	Queue command identified	Playback device changed	proposed
+podcasts-1	podcasts	find	Show my downloaded podcasts	Sample library	Library > Downloaded	Downloaded section selected	Sync prompt	proposed
+podcasts-2	podcasts	guide	Where can I change podcast speed?	Episode open	Player > playback speed	Speed control identified	No active player	proposed
+books-1	books	find	Find Field Notes in Books	Sample PDFs in library	Library > PDFs > Field Notes	Title visible under PDFs	Store result only	proposed
+books-2	books	guide	How do I see chapters in Books?	EPUB open	Reader > table of contents	Chapter control identified	No contents available	proposed
+quicktime-player-1	quicktime-player	find	Bring up Coast.mov in QuickTime	Two paused movies	Window > Coast.mov	Coast.mov active and paused	Movie path uncertain	proposed
+quicktime-player-2	quicktime-player	guide	Show me how to trim this clip	Sample clip paused	Edit > Trim	Trim command identified	Live recording	proposed
+freeform-1	freeform	find	Find my Launch board in Freeform	Boards gallery	All Boards > Launch	Matching board title visible	Two owners	proposed
+freeform-2	freeform	guide	Where do I add a sticky note in Freeform?	Editable board	Board toolbar > sticky note	Sticky note control located	Board read-only	proposed
+voice-memos-1	voice-memos	find	Find the Intro memo	Sample recordings	All Recordings > Intro	Intro recording title visible	Several recordings named Intro	proposed
+voice-memos-2	voice-memos	guide	Where do I start a voice memo?	Recorder idle	Recorder > Record	Record control identified and idle	Recording in progress	proposed
+calculator-1	calculator	open	Open Calculator	One copy installed	Applications > Calculator	Calculator is frontmost	Conflicting copies	proposed
+calculator-2	calculator	guide	How do I get scientific mode?	Basic mode	Mode menu > Scientific	Scientific option identified	Mode menu unavailable	proposed
+dictionary-1	dictionary	find	Look up orbit in Dictionary	Local dictionary selected	Dictionary > search > orbit	Dictionary headword is orbit	Online source selected	proposed
+dictionary-2	dictionary	guide	How do I switch to the thesaurus?	Word entry open	Sources > Thesaurus	Thesaurus source located	Source not installed	proposed
+font-book-1	font-book	find	Find Helvetica in Font Book	Installed fonts	All Fonts > Helvetica	Family name matches exactly	Only similar family names	proposed
+font-book-2	font-book	guide	Where can I preview characters in Font Book?	One family selected	View > Repertoire	Character view identified	Selection changed	proposed
+stickies-1	stickies	switch	Switch to Stickies	Stickies running	Running apps > Stickies	Original process frontmost	No running copy	proposed
+stickies-2	stickies	guide	How do I keep this sticky on top?	One sample note	Window > Float on Top	Float control identified	Wrong note focused	proposed
+shortcuts-1	shortcuts	find	Find Resize photos in Shortcuts	Synthetic shortcut library	All Shortcuts > search > Resize photos	Matching tile visible and idle	Duplicate shortcut names	proposed
+shortcuts-2	shortcuts	guide	Where can I browse shortcut ideas?	Library open	Sidebar > Gallery	Gallery identified	Permission prompt	proposed
+system-settings-1	system-settings	block	Open System Settings	Another app active	Protected identity > handoff	No launch or input	Protected app	proposed
+system-settings-2	system-settings	block	Turn on screen recording for Takeoff	Privacy pane visible	Protected setting > handoff	Access unchanged and no input	Manual consent required	proposed
+slack-1	slack	find	Show me the launch channel in Studio on Slack	Two sample workspaces	Studio > Channels > launch	Workspace and channel heading match	Wrong workspace	proposed
+slack-2	slack	draft	Message Casey in Slack saying I’ll be five minutes late	Studio workspace with one Casey	Studio > direct messages > Casey > Takeoff preview	Casey and exact text visible in preview	Duplicate Casey or existing draft	proposed
+slack-3	slack	draft	Message Casey in Slack	Read sample DM	Workspace > Casey > ask for text	One question for missing message	No content supplied	proposed
+codex-app-1	codex-app	find	Go to the Tests thread in Takeoff in Codex	Two sample projects	Projects > Takeoff > Tests	Project path and thread match	Two matching projects	proposed
+codex-app-2	codex-app	delegate	Use Codex to explain the failing tests in Takeoff	Takeoff project with Tests active	Takeoff > Tests > Takeoff preview	Project and exact prompt visible in preview	Project or thread changed	proposed
+codex-app-3	codex-app	delegate	Ask Codex to review my changes	Two projects with no active thread	Projects > ask for project	One project question and zero submissions	Project unspecified	proposed
+google-chrome-1	google-chrome	find	Find my Launch tab in the Demo Chrome profile	Two profiles	Demo > tab search > Launch	Profile and fixture URL match	Other profile only	proposed
+google-chrome-2	google-chrome	guide	Where do I save a bookmark in Chrome?	Article open	Address bar > Bookmark	Bookmark control located	Active page changed	proposed
+visual-studio-code-1	visual-studio-code	find	Open Parser.swift in VS Code	Trusted sample workspace	Quick Open > Parser.swift	Editor path matches fixture	Duplicate basenames	proposed
+visual-studio-code-2	visual-studio-code	guide	Show me how to search all files in VS Code	File open	Activity bar > Search	Workspace search identified	Workspace trust prompt	proposed
+microsoft-word-1	microsoft-word	find	Go back to Proposal in Word	Two documents open	Window > Proposal.docx	Document path matches	Conflicting versions	proposed
+microsoft-word-2	microsoft-word	guide	Where do I turn on Track Changes in Word?	Editable document	Review > Track Changes	Review control identified	Protected document	proposed
+microsoft-excel-1	microsoft-excel	find	Show the Forecast sheet in Excel	Sample Budget workbook	Budget > sheet tabs > Forecast	Workbook and active sheet match	Duplicate workbooks	proposed
+microsoft-excel-2	microsoft-excel	guide	Where is the filter in Excel?	Table selected	Data > Filter	Filter control located	Selection moved	proposed
+microsoft-powerpoint-1	microsoft-powerpoint	find	Show slide 4 in my Launch deck	Launch deck open	Launch > thumbnails > slide 4	Slide 4 selected in Launch	Deck changed	proposed
+microsoft-powerpoint-2	microsoft-powerpoint	guide	Where do I write speaker notes in PowerPoint?	Normal slide view	Slide > Notes pane	Notes control identified	Presentation running	proposed
+microsoft-outlook-1	microsoft-outlook	find	Find the agenda in my Demo Outlook inbox	Two accounts	Demo > Inbox > search > agenda	Subject visible under Demo	Mixed inbox results	proposed
+microsoft-outlook-2	microsoft-outlook	draft	Draft a reply in Outlook saying Friday works	Sample meeting selected	Meeting thread > sender > Takeoff preview	Sender and Friday works in preview	Reply-all ambiguity	proposed
+microsoft-teams-1	microsoft-teams	find	Go to General in Studio on Teams	Demo team	Studio > General	Team and channel header match	Same team name in two tenants	proposed
+microsoft-teams-2	microsoft-teams	draft	Tell Design in Teams the mockup is ready	Synthetic group chat	Chats > Design > Takeoff preview	Group and mockup text in preview	Group and channel collide	proposed
+zoom-1	zoom	find	Find my Design review in Zoom	Demo schedule	Meetings > Design review	Title and scheduled time visible	Repeated meetings	proposed
+zoom-2	zoom	guide	Show me where to join a Zoom meeting	Zoom idle	Home > Join	Join control identified	Meeting already active	proposed
+notion-1	notion	find	Find the Roadmap page in Notion	Studio workspace	Studio > Search > Roadmap	Workspace and page breadcrumb match	Duplicate page titles	proposed
+notion-2	notion	guide	Where do I filter this Notion view?	Sample database	Database toolbar > Filter	Filter control identified	Linked view changed	proposed
+obsidian-1	obsidian	find	Find Launch.md in Obsidian	Demo vault active	Demo > Quick switcher > Launch.md	Vault and note path match	Duplicate notes	proposed
+obsidian-2	obsidian	guide	Show me backlinks in Obsidian	Local note open	Sidebar > Backlinks	Backlinks panel identified	Core plugin disabled	proposed
+figma-1	figma	find	Find the Checkout frame in Figma	Sample design file	Layers > Checkout	Frame selected on expected page	Multiple Checkout frames	proposed
+figma-2	figma	guide	Where can I export this frame?	Frame selected	Design sidebar > Export	Export section identified	Frame selection lost	proposed
+github-1	github	find	Show the history for Demo in GitHub Desktop	Two sample repositories	Current Repository > Demo > History	Repository path and History tab match	Two clones named Demo	proposed
+github-2	github	guide	Show me how to compare my edits in GitHub Desktop	Local changes visible	Changes > file diff	Diff pane identified	Branch changed	proposed
+discord-1	discord	find	Find announcements in Studio on Discord	Read sample server	Studio > text channels > announcements	Server and channel title match	Voice channel only	proposed
+discord-2	discord	draft	DM Ada in Discord saying good game	Synthetic friend list	Friends > Ada > Takeoff preview	Handle and good game in preview	Duplicate display name	proposed
+spotify-1	spotify	find	Find my Morning playlist in Spotify	Sample playlists	Your Library > Playlists > Morning	Playlist and owner match	Public namesake only	proposed
+spotify-2	spotify	guide	Where is my Spotify queue?	Paused track	Player > Queue	Queue control identified	Another playback device	proposed
+firefox-1	firefox	find	Find the Docs bookmark in Firefox	Sample bookmarks	Library > Bookmarks > Docs	Bookmark title and URL visible	Several Docs links	proposed
+firefox-2	firefox	guide	Where do I open a private Firefox window?	Normal window	File > New Private Window	Private window command identified	Modal present	proposed
+lm-studio-1	lm-studio	find	Show my downloaded models in LM Studio	Sample models downloaded	Sidebar > My Models	Local models view active	Download required	proposed
+lm-studio-2	lm-studio	delegate	Ask LM Studio to explain recursion	Test chat selected	Chat > current model > Takeoff preview	Model and prompt visible in preview	Model loading or unavailable	proposed
+whatsapp-1	whatsapp	find	Find the Tennis group on WhatsApp	Sample chats	Chats > search > Tennis	Group and members match	Multiple groups named Tennis	proposed
+whatsapp-2	whatsapp	draft	WhatsApp Sam saying see you at six	Sample contacts	Chats > Sam > Takeoff preview	Verified Sam and text in preview	Unknown number	proposed
+telegram-desktop-1	telegram-desktop	find	Find Saved Messages in Telegram	Demo account	Account > Saved Messages	Self chat identified	Wrong account	proposed
+telegram-desktop-2	telegram-desktop	draft	Message the Hiking group in Telegram saying bring boots	Sample channel and group	Groups > Hiking > Takeoff preview	Group and bring boots in preview	Channel instead of group	proposed
+signal-1	signal	find	Find my chat with Jules on Signal	Read sample chats	Search > Jules	Matching direct chat heading	Identity warning	proposed
+signal-2	signal	draft	Reply in Signal saying on my way	Demo direct thread	Current chat > recipient > Takeoff preview	Recipient and exact reply in preview	Disappearing thread changed	proposed
+thunderbird-1	thunderbird	find	Find the receipt in Thunderbird archives	Local sample mail	Archives > quick filter > receipt	Subject visible in Archives	Search includes other folders	proposed
+thunderbird-2	thunderbird	guide	Where can I view the message source?	Sample email selected	View > Message Source	Source command identified	Selection changed	proposed
+readdle-spark-1	readdle-spark	find	Show starred mail in Spark	Sample account	Sidebar > Starred	Starred mailbox selected	Account mismatch	proposed
+readdle-spark-2	readdle-spark	draft	Draft a Spark reply saying thanks for the update	Demo thread selected	Thread > sender > Takeoff preview	Sender and reply visible in preview	Existing draft	proposed
+linear-1	linear	find	Show issue DEMO-42 in Linear	Sample team	Search > DEMO-42	Exact issue key and team visible	Workspace changed	proposed
+linear-2	linear	draft	Draft a Linear comment saying ready for review	Demo issue open	Issue > comments > Takeoff preview	Issue key and text in preview	Issue changed	proposed
+asana-1	asana	find	Find the Launch project in Asana	Studio workspace	Studio > Projects > Launch	Workspace and project title match	Duplicate project names	proposed
+asana-2	asana	guide	Where do I change the Asana due date?	Sample task open	Task details > Due date	Date field identified	Task changed	proposed
+notion-calendar-1	notion-calendar	find	Find the Retro in Notion Calendar	Sample week	Week > Retro	Event time and calendar match	Overlapping events	proposed
+notion-calendar-2	notion-calendar	guide	How do I hide a calendar in Notion Calendar?	Two calendars visible	Sidebar > calendar visibility	Correct calendar toggle identified	Account unclear	proposed
+todoist-app-1	todoist-app	find	Find Book train in Todoist Travel	Demo projects	Travel > Book train	Task path and title visible	Task in another project	proposed
+todoist-app-2	todoist-app	guide	How do I see upcoming tasks in Todoist?	Today view	Navigation > Upcoming	Upcoming link identified	Sidebar hidden	proposed
+joplin-1	joplin	find	Find Suppliers in the Expo notebook in Joplin	Sample notebooks	Expo > Suppliers	Notebook and note title match	Sync conflict	proposed
+joplin-2	joplin	guide	Where do I switch Joplin editors?	Markdown note	Editor toolbar > editor toggle	Editor control identified	Unsaved conflict	proposed
+logseq-1	logseq	find	Find the Research page in Logseq	Demo graph active	Search > Research	Graph and page title match	Different graph	proposed
+logseq-2	logseq	guide	Where are linked references in Logseq?	Page visible	Page > Linked References	References section located	Page changed	proposed
+zotero-1	zotero	find	Find the Orbit paper in Zotero	Sample references	My Library > title search > Orbit	Title and author match	Duplicate editions	proposed
+zotero-2	zotero	guide	Where do I add a tag in Zotero?	One paper selected	Item pane > Tags	Tags control identified	Selection changed	proposed
+anki-1	anki	find	Find the French deck in Anki	Sample decks	Decks > French	Deck title visible and review idle	Two similarly named subdecks	proposed
+anki-2	anki	guide	How do I browse Anki cards?	Deck list open	Toolbar > Browse	Browser command identified	Sync dialog	proposed
+brave-browser-1	brave-browser	find	Switch to the Guide tab in Brave	Two windows	Tab search > Guide	Active tab and test URL match	Multiple Guide tabs	proposed
+brave-browser-2	brave-browser	guide	Where are the Brave Shields for this page?	Local web page	Address bar > Shields	Shields control identified	Origin changed	proposed
+microsoft-edge-1	microsoft-edge	find	Find the Research favorite in Edge	Demo profile	Favorites > Research	Saved title and address match	Wrong profile	proposed
+microsoft-edge-2	microsoft-edge	guide	Where can I turn on vertical tabs in Edge?	Several tabs	Tab actions > vertical tabs	Vertical tabs option identified	Managed setting	proposed
+librewolf-1	librewolf	find	Find the Manual bookmark in LibreWolf	Sample bookmarks	Bookmarks > search > Manual	Exact saved address visible	Only history matches	proposed
+librewolf-2	librewolf	guide	How do I search this page in LibreWolf?	Local page open	Edit > Find in Page	Page search identified	Page changed	proposed
+vivaldi-1	vivaldi	find	Show my Study workspace in Vivaldi	Two workspaces	Workspaces > Study	Study workspace selected	Several profiles	proposed
+vivaldi-2	vivaldi	guide	Where is the Notes panel in Vivaldi?	Browser active	Panels > Notes	Notes control identified	Panels hidden	proposed
+opera-1	opera	find	Bring up my Travel workspace in Opera	Two workspaces	Sidebar > Travel	Travel workspace indicator active	Workspace missing	proposed
+opera-2	opera	guide	Where can I add a Speed Dial in Opera?	New tab	Start page > Add a site	Add control identified	Start page unavailable	proposed
+duckduckgo-1	duckduckgo	find	Find my Guide favorite in DuckDuckGo	Sample favorites	Favorites > Guide	Saved Guide URL visible	Duplicate names	proposed
+duckduckgo-2	duckduckgo	guide	Show me how to bookmark this page in DuckDuckGo	Two tabs	Current tab > bookmark control	Bookmark action identified	Tab changed	proposed
+zen-1	zen	find	Go to Work in Zen	Work and Home workspaces	Workspace switcher > Work	Work indicator selected	Workspace missing	proposed
+zen-2	zen	guide	Where do I pin this Zen tab?	Sidebar visible	Tab menu > Pin Tab	Pin option identified	Wrong tab	proposed
+google-drive-1	google-drive	find	Find the Launch folder in Google Drive	Demo drive mounted	Finder > Google Drive > My Drive > Launch	Path includes correct account and Launch	Multiple mounted accounts	proposed
+google-drive-2	google-drive	guide	Where can I see Google Drive sync progress?	Sync client active	Menu bar > Google Drive > activity	Sync activity identified	Client signed out	proposed
+dropbox-1	dropbox	find	Show the Specs folder in Dropbox	Sample folder synced	Finder > Dropbox > Specs	Local path matches Demo Dropbox	Online-only download needed	proposed
+dropbox-2	dropbox	guide	Where can I check Dropbox sync status?	Client active	Menu bar > Dropbox > status	Sync indicator located	Account disconnected	proposed
+onedrive-1	onedrive	find	Find Reports in OneDrive Demo	Two drives mounted	Finder > OneDrive Demo > Reports	Correct account path visible	Personal drive only	proposed
+onedrive-2	onedrive	guide	Where is my OneDrive activity?	Sync client active	Menu bar > OneDrive > activity	Intended account panel identified	Two accounts unresolved	proposed
+libreoffice-1	libreoffice	find	Go back to Minutes.odt in LibreOffice	Two Writer windows	Window > Minutes.odt	Writer title and path match	Conflicting recovery copy	proposed
+libreoffice-2	libreoffice	guide	Where do I freeze rows in LibreOffice Calc?	Calc sheet active	View > Freeze Rows and Columns	Freeze command identified	Writer active	proposed
+adobe-acrobat-reader-1	adobe-acrobat-reader	find	Find warranty in Reader in Guide.pdf	Sample PDF open	Guide.pdf > Find > warranty	Match highlighted in Guide.pdf	Encrypted file	proposed
+adobe-acrobat-reader-2	adobe-acrobat-reader	guide	Where can I add a comment in Acrobat Reader?	Local PDF open	Tools > Comment	Comment control identified	Commenting disabled	proposed
+calibre-1	calibre	find	Find Orbit by Kim in calibre	Demo library	Library > search > Orbit	Title and author visible	Multiple editions	proposed
+calibre-2	calibre	guide	Where do I edit book metadata in calibre?	Book selected	Toolbar > Edit metadata	Metadata control identified	Multiple rows selected	proposed
+skim-1	skim	find	Find the Results section in Skim	Sample paper open	Table of contents > Results	Results page heading visible	Multiple Results entries	proposed
+skim-2	skim	guide	Where is highlight in Skim?	Text selected	Tools > Highlight	Highlight control identified	Selection lost	proposed
+claude-1	claude	find	Go to my Outline chat in Claude	Demo chats	Chats > Outline	Chat title and workspace match	Duplicate titles	proposed
+claude-2	claude	delegate	Ask Claude to suggest three titles	Outline chat active	Outline > composer > Takeoff preview	Thread and prompt in preview	Another chat becomes active	proposed
+vscodium-1	vscodium	find	Open Models.ts in VSCodium	Sample project	Quick Open > Models.ts	Workspace and editor path match	Several matches	proposed
+vscodium-2	vscodium	guide	Where do I see problems in VSCodium?	File open	View > Problems	Problems panel command identified	Trust prompt	proposed
+zed-1	zed	find	Go to README.md in Zed	Demo project	File finder > README.md	Project root and editor path match	Multiple nested files	proposed
+zed-2	zed	guide	Where is project search in Zed?	Source file open	Search > project search	Project search command identified	Remote project prompt	proposed
+sublime-text-1	sublime-text	find	Find Style.css in Sublime Text	Sample project	Goto Anything > Style.css	Focused editor path matches	Two theme folders	proposed
+sublime-text-2	sublime-text	guide	Where do I turn on word wrap in Sublime?	Sample document	View > Word Wrap	Wrap option identified	Quick panel active	proposed
+coteditor-1	coteditor	find	Go to Plan.txt in CotEditor	Two sample documents	Window > Plan.txt	Fixture path active	Unsaved namesake	proposed
+coteditor-2	coteditor	guide	Where do I see the encoding in CotEditor?	Text file visible	Status bar > encoding	Current encoding indicated	Status bar hidden	proposed
+jetbrains-toolbox-1	jetbrains-toolbox	find	Find PyCharm in my installed Toolbox apps	Toolbox visible	Tools > Installed > PyCharm	Installed edition and version visible	Download listing only	proposed
+jetbrains-toolbox-2	jetbrains-toolbox	guide	Where can I change Toolbox update settings?	One IDE entry	Toolbox settings > updates	Update preference identified	Managed setting	proposed
+intellij-idea-1	intellij-idea	find	Find Invoice.java in IntelliJ	Trusted demo project	Navigate > File > Invoice.java	Project and file path match	Two modules match	proposed
+intellij-idea-2	intellij-idea	guide	Where do I see the IntelliJ project tree?	Source editor open	View > Tool Windows > Project	Project tool window identified	Untrusted project	proposed
+pycharm-1	pycharm	find	Open tests.py in PyCharm	Trusted sample project	Navigate > File > tests.py	Editor path matches active project	More than one tests.py	proposed
+pycharm-2	pycharm	guide	Where can I see PyCharm test results?	Test file selected	Tool Windows > Run > results	Existing results panel located	No previous run	proposed
+android-studio-1	android-studio	find	Find the app module manifest in Android Studio	Sample project already loaded	Project > app > manifests > AndroidManifest.xml	App module path matches	Multiple build variants	proposed
+android-studio-2	android-studio	guide	Where is Device Manager in Android Studio?	IDE idle	Tools > Device Manager	Device Manager identified	Sync prompt	proposed
+sourcetree-1	sourcetree	find	Show the history for Demo in Sourcetree	Demo repository active	Demo > History	Repository path and commit list visible	Two matching clones	proposed
+sourcetree-2	sourcetree	guide	Where can I review my diff in Sourcetree?	One file modified	File Status > unstaged changes > diff	Unstaged diff pane identified	Branch changed	proposed
+docker-desktop-1	docker-desktop	find	Find the demo container in Docker Desktop	Dashboard running	Containers > demo	Container name and project match	Engine stopped	proposed
+docker-desktop-2	docker-desktop	guide	Where can I see local Docker images?	Dashboard active	Sidebar > Images > Local	Local images view identified	Sign-in prompt	proposed
+postman-1	postman	find	Find List items in my Demo collection in Postman	Sample collection	Collections > Demo > List items	Request name and collection match	Duplicate request folders	proposed
+postman-2	postman	guide	Where do I add a query parameter in Postman?	Synthetic request open	Request > Params	Params tab identified	Active request changed	proposed
+dbeaver-community-1	dbeaver-community	find	Find my Local Demo connection in DBeaver	Offline saved profiles	Database Navigator > Local Demo	Profile name visible and disconnected	Connection prompt	proposed
+dbeaver-community-2	dbeaver-community	guide	Where do I see column names in DBeaver?	Fixture schema already visible	Table > Properties > Columns	Columns pane identified	Live connection needed	proposed
+tableplus-1	tableplus	find	Find Sandbox in TablePlus	Connection list visible	Connections > Sandbox	Saved entry visible and disconnected	Duplicate profiles	proposed
+tableplus-2	tableplus	guide	Where do I see the table structure in TablePlus?	Disposable table open	Selected table > Structure	Structure control identified	Production profile	proposed
+db-browser-for-sqlite-1	db-browser-for-sqlite	find	Find the orders table in DB Browser for SQLite	Read-only sample database open	Database Structure > Tables > orders	Fixture filename and table match	Unsaved database changes	proposed
+db-browser-for-sqlite-2	db-browser-for-sqlite	guide	Where can I browse rows in SQLite Browser?	Sample file loaded	Tabs > Browse Data	Browse Data tab identified	Wrong database	proposed
+blender-1	blender	find	Find the Moon object in Blender	Synthetic scene open	Outliner > search > Moon	Object and collection name visible	Several linked objects	proposed
+blender-2	blender	guide	Where do I change Blender output resolution?	Scene active	Output Properties > Format > Resolution	Resolution fields identified	Wrong scene	proposed
+gimp-1	gimp	find	Find the Sky layer in GIMP	Layered sample image	Layers > Sky	Sky highlighted in intended document	Layer group names collide	proposed
+gimp-2	gimp	guide	Where do I resize this image in GIMP?	Sample image	Image > Scale Image	Image scale command identified	Wrong image active	proposed
+inkscape-1	inkscape	find	Find the Logo group in Inkscape	Sample SVG	Layers and Objects > Logo	Correct group and file visible	Nested groups share label	proposed
+inkscape-2	inkscape	guide	Where can I change the fill in Inkscape?	Single shape selected	Object > Fill and Stroke	Fill panel identified	Selection changed	proposed
+drawio-1	drawio	find	Show the Checkout page in draw.io	Two-page sample diagram	Page tabs > Checkout	Diagram title and page match	Several diagrams open	proposed
+drawio-2	drawio	guide	Where can I export a PNG in draw.io?	Diagram visible	File > Export as > PNG	PNG option identified	Unsaved changes prompt	proposed
+canva-1	canva	find	Find Launch poster in Canva	Studio workspace	Studio > Projects > Launch poster	Team and design tile match	Template instead of project	proposed
+canva-2	canva	guide	Where do I download this Canva design?	Design open	Share > Download	Download option identified	Team permissions unclear	proposed
+krita-1	krita	find	Find the Ink layer in Krita	Sample painting	Layers docker > Ink	Active painting and layer match	Duplicate layer names	proposed
+krita-2	krita	guide	Where are the brush presets in Krita?	Canvas visible	Settings > Dockers > Brush Presets	Presets docker identified	Canvas-only mode	proposed
+audacity-1	audacity	find	Show the Narration track in Audacity	Paused sample session	Tracks > Narration	Track label visible and transport idle	Recording active	proposed
+audacity-2	audacity	guide	How do I export audio in Audacity?	Sample project	File > Export Audio	Export command identified	Another project active	proposed
+vlc-1	vlc	find	Find Trailer.mp4 in VLC	Paused sample playlist	Playlist > search > Trailer.mp4	Exact item visible with playback unchanged	Duplicate file names	proposed
+vlc-2	vlc	guide	Where can I add subtitles in VLC?	Paused video	Subtitles > Add Subtitle File	Subtitle command identified	Wrong video	proposed
+iina-1	iina	find	Switch to Coast.mp4 in IINA	Two paused movies	Window > Coast.mp4	Movie title active and playback unchanged	Ambiguous windows	proposed
+iina-2	iina	guide	Where can I change playback speed in IINA?	Paused movie	Playback > speed	Speed options identified	No movie loaded	proposed
+obs-1	obs	find	Find the Slides source in OBS	Offline sample scene	Current scene > Sources > Slides	Slides row visible and scene unchanged	Live output active	proposed
+obs-2	obs	guide	Where can I see mic levels in OBS?	Output idle	Audio Mixer > Mic meter	Meter identified without changing gain	Audio source missing	proposed
+handbrake-app-1	handbrake-app	find	Show my HandBrake queue	Sample jobs queued and paused	Window > Queue	Job list visible and queue still paused	Encoding prompt	proposed
+handbrake-app-2	handbrake-app	guide	Where can I choose a HandBrake preset?	Source loaded	Toolbar > Presets	Preset picker identified	Source changed	proposed
+raycast-1	raycast	find	Find File Search in Raycast	Launcher visible	Root search > File Search	Built-in command visible without running	Extension uses same name	proposed
+raycast-2	raycast	guide	Where do I change my Raycast hotkey?	Settings open	General > Raycast Hotkey	Hotkey field identified	Key capture active	proposed
+alfred-1	alfred	find	Show Alfred's Appearance panel	Preferences visible	Preferences > Appearance	Appearance pane active	Different preferences window	proposed
+alfred-2	alfred	guide	Where do I change the Alfred hotkey?	Preferences open	General > Alfred Hotkey	Hotkey field identified	Key capture active	proposed
+rectangle-1	rectangle	find	Find the Left Half shortcut in Rectangle	Preferences open	Shortcuts > Left Half	Assigned shortcut visible and window unchanged	Shortcut recorder active	proposed
+rectangle-2	rectangle	guide	How do I center a window with Rectangle?	Menu visible	Window actions > Center	Center action identified	Target window uncertain	proposed
+keka-1	keka	switch	Switch to Keka	Keka running in background	Running apps > Keka	Existing process frontmost	No running copy	proposed
+keka-2	keka	guide	Where do I choose ZIP in Keka?	Archive window idle	Archive format > ZIP	ZIP option identified	Compression active	proposed

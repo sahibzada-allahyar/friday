@@ -1,0 +1,5 @@
+{"cloud":true,"duration":23500,"pace":2,"events":[
+{"at":1400,"text":"Read the four digit code displayed at the top right of this notebook. Put just those digits into the focused empty text area, then toggle Pin on. Verify the result and answer briefly."},
+{"at":9700,"text":"Append a space followed by that code with digits reversed to the end of my existing text. Leave the pin as it is. Check and tell me the result."},
+{"at":17100,"text":"Where in this window would I start a new note? Mark it with an arrow pointing at it and a short label. Do not click anything."},
+{"at":22950,"control":"sample"}]}

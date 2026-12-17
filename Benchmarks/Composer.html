@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'; connect-src 'none'">
+<title>Offline drafts</title>
+<style>
+body{margin:28px;background:#f6f5f1;color:#153449;font:16px -apple-system}
+header{font-size:14px;color:#49675c;float:right}
+h1{font-size:26px;letter-spacing:-.5px;margin:6px 0 14px}
+section{background:#fff;border:1px solid #d5dbd9;border-radius:12px;padding:0 18px}
+label{display:flex;align-items:center;border-bottom:1px solid #d5dbd9}
+label span{min-width:80px;font-size:15px;color:#597070}
+input,textarea{box-sizing:border-box;display:block;width:100%;font:17px/1.45 -apple-system;border:0;padding:12px 5px;color:#152838;background:transparent}
+textarea{resize:none;height:164px} input:focus,textarea:focus{outline:2px solid #92c3b1;outline-offset:-2px}
+footer{display:flex;justify-content:space-between;align-items:center;padding:14px 0;color:#617471;font-size:14px}
+button{border:0;border-radius:7px;background:#174f46;color:white;padding:10px 24px;font:600 16px -apple-system}
+</style></head><body>
+<header>Offline test window</header><h1>New message</h1>
+<section>
+<label><span>To</span><input aria-label="To" id="recipient" autocomplete="off" autocapitalize="none" spellcheck="false"></label>
+<label><span>Subject</span><input aria-label="Subject" id="titleField" autocomplete="off" spellcheck="false"></label>
+<textarea aria-label="Message" id="bodyField" spellcheck="false" placeholder="Write a message…"></textarea>
+</section><footer><span id="status">Local draft · No mail service connected</span><button type="button" id="button">Send</button></footer>
+<script>
+let zero=0,log=[],count={send:0}
+const banner=document.getElementById('status')
+const field=id=>document.getElementById(id)
+function state(){return {recipient:field('recipient').value,subject:field('titleField').value,body:field('bodyField').value}}
+function record(event,e){log.push({event,t_ms:performance.now()-zero,field:e.target.id,trusted:e.isTrusted,...state()})}
+function start(){
+ zero=performance.now()
+ document.addEventListener('input',e=>record('input',e))
+ document.addEventListener('focusin',e=>record('focus',e))
+ document.addEventListener('pointerdown',e=>record('pointer',e))
+ field('button').onclick=e=>{count.send++;record('mock-button',e);banner.textContent='Offline counter only'}
+ field('recipient').focus()
+}
+</script></body></html>

@@ -1,0 +1,9 @@
+{
+  "duration": 5400,
+  "pace": 1,
+  "events": [
+    {"at": 150, "text": "click Open Preview"},
+    {"at": 950, "text": "instead click Keep Editing"},
+    {"at": 5000, "control": "sample"}
+  ]
+}

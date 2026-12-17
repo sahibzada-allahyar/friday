@@ -1,0 +1,15 @@
+{
+  "duration": 10500,
+  "pace": 1,
+  "events": [
+    {
+      "at": 150,
+      "text": "Use the Open Preview button in this draft just once. Verify the last action shown on screen."
+    },
+    {
+      "at": 10300,
+      "control": "sample"
+    }
+  ],
+  "cloud": true
+}

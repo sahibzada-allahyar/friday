@@ -1,0 +1,14 @@
+{
+  "duration": 5600,
+  "pace": 1,
+  "events": [
+    {
+      "at": 150,
+      "text": "click Build Preview then click Keep Draft"
+    },
+    {
+      "at": 5400,
+      "control": "sample"
+    }
+  ]
+}

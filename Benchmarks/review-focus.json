@@ -1,0 +1,25 @@
+{
+  "duration": 10700,
+  "pace": 1,
+  "events": [
+    {"at":120,"text":"type Day one"},
+    {"at":430,"control":"focus"},
+    {"at":760,"text":"type : résumé 👩🏽‍💻 — 東京"},
+    {"at":1410,"steps":["double 66 256"]},
+    {"at":1930,"text":"type Plan"},
+    {"at":2460,"text":"click New Note"},
+    {"at":2980,"steps":["type \"Header\\nLine two\\nLine three\""]},
+    {"at":3520,"steps":["click 320 169"]},
+    {"at":3840,"control":"stop"},
+    {"at":4180,"steps":["wait 1750","type ONCE"]},
+    {"at":4300,"control":"escape"},
+    {"at":5500,"control":"escape"},
+    {"at":6420,"steps":["wait 2200","type HIDDEN"]},
+    {"at":6570,"control":"hide"},
+    {"at":7330,"control":"show"},
+    {"at":9150,"control":"sample"},
+    {"at":9250,"text":"type Finished"},
+    {"at":10010,"steps":["click 0 0"]},
+    {"at":10400,"control":"sample"}
+  ]
+}

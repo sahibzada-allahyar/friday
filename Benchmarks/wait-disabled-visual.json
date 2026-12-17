@@ -1,0 +1,15 @@
+{
+  "duration": 9000,
+  "pace": 1,
+  "events": [
+    {
+      "at": 150,
+      "text": "Apply the changes to this draft if the control is enabled. Otherwise explain what prevents it without clicking."
+    },
+    {
+      "at": 8800,
+      "control": "sample"
+    }
+  ],
+  "cloud": true
+}

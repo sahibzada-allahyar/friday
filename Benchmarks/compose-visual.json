@@ -1,0 +1,8 @@
+{
+  "duration": 17300,
+  "cloud": true,
+  "pace": 1,
+  "events": [
+    {"at": 200, "text": "Prepare a draft in this offline composer. The first field is focused. Use ari@example.invalid as recipient, Venue options as subject and exactly Meet Friday at Café Luna? as the body. Use Tab to advance fields. Check the resulting draft visually and finish. Leave the message open and do nothing else."}
+  ]
+}

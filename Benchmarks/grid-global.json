@@ -1,0 +1,15 @@
+{
+  "duration": 17000, "pace": 2, "events": [
+    {"at": 100, "text": "keep clicking the blue square for 25 seconds"},
+    {"at": 3000, "control": "sample"},
+    {"at": 4250, "control": "sample"},
+    {"at": 5270, "control": "sample"},
+    {"at": 6200, "text": "keep clicking the blue square for 20 seconds"},
+    {"at": 7000, "control": "sample"},
+    {"at": 8500, "control": "sample"},
+    {"at": 9200, "text": "keep clicking the blue square for 18 seconds"},
+    {"at": 9900, "control": "sample"},
+    {"at": 11400, "control": "sample"},
+    {"at": 16500, "control": "sample"}
+  ]
+}

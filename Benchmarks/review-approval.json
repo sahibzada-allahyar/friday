@@ -1,0 +1,23 @@
+{
+  "duration": 11600,
+  "pace": 1,
+  "events": [
+    {"at":160,"text":"click Send"},
+    {"at":690,"control":"approve"},
+    {"at":1600,"control":"sample"},
+    {"at":2510,"control":"approve"},
+    {"at":3180,"control":"sample"},
+    {"at":3440,"text":"click Send"},
+    {"at":5700,"control":"sample"},
+    {"at":5850,"control":"approve"},
+    {"at":6110,"control":"approve"},
+    {"at":6540,"steps":["click 320 169"]},
+    {"at":8840,"control":"stop"},
+    {"at":8920,"control":"approve"},
+    {"at":9300,"text":"press Return"},
+    {"at":9590,"control":"stop"},
+    {"at":10000,"text":"click Select"},
+    {"at":10600,"text":"click Pin"},
+    {"at":11400,"control":"sample"}
+  ]
+}

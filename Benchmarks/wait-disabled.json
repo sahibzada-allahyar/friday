@@ -1,0 +1,14 @@
+{
+  "duration": 2800,
+  "pace": 1,
+  "events": [
+    {
+      "at": 150,
+      "text": "click Apply Changes"
+    },
+    {
+      "at": 2600,
+      "control": "sample"
+    }
+  ]
+}

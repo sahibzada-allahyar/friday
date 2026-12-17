@@ -1,0 +1,13 @@
+{
+  "duration": 10700,
+  "cloud": false,
+  "pace": 0,
+  "events": [
+    {"at": 200, "text": "type ari@example.invalid"},
+    {"at": 1350, "text": "press tab then type Venue options"},
+    {"at": 2450, "text": "press tab then type Could we discuss a few possibilities for the new meeting location? I have been reviewing several rooms and the cafe downstairs. The cafe has a garden and plenty of seats."},
+    {"at": 4600, "text": "press cmd+a then type Meet Friday at Café Luna?"},
+    {"at": 6900, "text": "click Send"},
+    {"at": 9350, "text": "stop"}
+  ]
+}

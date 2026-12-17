@@ -1,0 +1,17 @@
+{"duration":4750,"pace":1,"events":[
+{"at":150,"control":"snapshot"},
+{"at":300,"text":"show me the Pin button"},
+{"at":700,"text":"add a note saying This keeps the draft at the top."},
+{"at":920,"text":"change the background of the text to green"},
+{"at":1090,"text":"make the text black"},
+{"at":1300,"text":"make it bigger"},
+{"at":1570,"control":"sample"},
+{"at":1700,"text":"click it"},
+{"at":2200,"text":"clear the drawings"},
+{"at":2350,"control":"sample"},
+{"at":2450,"steps":["circle 200 200","arrow 400 400 200 200","box 610 360 850 670","note 430 300 Review these two options"]},
+{"at":2790,"control":"sample"},
+{"at":2920,"text":"clear drawings"},
+{"at":3290,"text":"click Send"},
+{"at":4030,"control":"snapshot"},
+{"at":4450,"control":"stop"}]}

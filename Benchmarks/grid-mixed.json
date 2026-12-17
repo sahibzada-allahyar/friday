@@ -1,0 +1,17 @@
+{
+  "duration": 15000, "pace": 2, "events": [
+    {"at": 100, "text": "keep clicking the blue square for 20 seconds"},
+    {"at": 2300, "audio": "grid-steering.aiff"},
+    {"at": 2750, "control": "sample"},
+    {"at": 3800, "control": "sample"},
+    {"at": 4300, "text": "go faster"},
+    {"at": 4900, "control": "sample"},
+    {"at": 5120, "text": "slow down"},
+    {"at": 5480, "control": "sample"},
+    {"at": 6450, "text": "keep going"},
+    {"at": 7100, "control": "sample"},
+    {"at": 8650, "control": "sample"},
+    {"at": 10800, "control": "sample"},
+    {"at": 14700, "control": "sample"}
+  ]
+}

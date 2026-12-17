@@ -1,0 +1,23 @@
+{
+  "duration": 23600,
+  "pace": 2,
+  "cloud": true,
+  "events": [
+    {
+      "at": 250,
+      "text": "Watch this simulated notebook for 10 seconds. Wait for two changes to the four-digit number at the upper right. If the latest number is even, type the single word even into the focused draft. Otherwise type the word odd. Do not type any digits. Finish after that single word."
+    },
+    {
+      "at": 6000,
+      "control": "sample"
+    },
+    {
+      "at": 12000,
+      "control": "sample"
+    },
+    {
+      "at": 22500,
+      "control": "sample"
+    }
+  ]
+}

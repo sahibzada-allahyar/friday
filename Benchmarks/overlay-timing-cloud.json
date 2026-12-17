@@ -1,0 +1,20 @@
+{
+  "duration": 11900,
+  "pace": 2,
+  "cloud": true,
+  "fast": true,
+  "events": [
+    {
+      "at": 2600,
+      "text": "Which control begins a fresh draft in this window? Point to it with an arrow and add a short note naming it. Do not click or edit anything."
+    },
+    {
+      "at": 9450,
+      "text": "Change the background of the text to green"
+    },
+    {
+      "at": 10500,
+      "text": "Clear the drawings"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "duration": 6000,
+  "pace": 2,
+  "cloud": false,
+  "events": [
+    {
+      "at": 2600,
+      "text": "Show me the New Note button then add a note saying New Note starts a fresh draft."
+    },
+    {
+      "at": 3300,
+      "text": "Draw an arrow pointing at the New Note button."
+    },
+    {
+      "at": 3800,
+      "text": "Change the background of the text to green"
+    },
+    {
+      "at": 4300,
+      "text": "Make the text black"
+    },
+    {
+      "at": 4800,
+      "text": "Add a note saying A second draft."
+    },
+    {
+      "at": 5400,
+      "text": "Clear the drawings"
+    }
+  ]
+}

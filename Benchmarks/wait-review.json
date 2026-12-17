@@ -1,0 +1,18 @@
+{
+  "duration": 4200,
+  "pace": 1,
+  "events": [
+    {
+      "at": 150,
+      "text": "click Publish"
+    },
+    {
+      "at": 2750,
+      "control": "approve"
+    },
+    {
+      "at": 4000,
+      "control": "sample"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+app	name	alias	category	batch	availability	bundle_hint	version	installs_90d	reference
+finder	Finder	Mac Finder	Files	pilot	macOS	com.apple.finder	26.4	-	https://support.apple.com/en-euro/guide/mac-help/mchlp2605/27/mac/27
+safari	Safari	Apple Safari	Web	pilot	macOS	com.apple.Safari	26.6.2	-	https://support.apple.com/guide/safari/welcome/mac
+textedit	TextEdit	Text Edit	Writing	pilot	macOS	com.apple.TextEdit	1.20	-	https://support.apple.com/guide/textedit/welcome/mac
+preview	Preview	Apple Preview	Files	pilot	macOS	com.apple.Preview	11.0	-	https://support.apple.com/guide/preview/welcome/mac
+notes	Notes	Apple Notes	Writing	pilot	macOS	com.apple.Notes	4.13	-	https://support.apple.com/guide/notes/welcome/mac
+mail	Mail	Apple Mail	Communication	next	macOS	com.apple.mail	16.0	-	https://support.apple.com/guide/mail/welcome/mac
+calendar	Calendar	Apple Calendar	Planning	next	macOS	com.apple.iCal	16.0	-	https://support.apple.com/guide/calendar/welcome/mac
+reminders	Reminders	Apple Reminders	Planning	next	macOS	com.apple.reminders	7.0	-	https://support.apple.com/guide/reminders/welcome/mac
+messages	Messages	iMessage	Communication	next	macOS	com.apple.MobileSMS	26.0	-	https://support.apple.com/guide/messages/welcome/mac
+facetime	FaceTime	Face Time	Communication	transfer	macOS	com.apple.FaceTime	36	-	https://support.apple.com/guide/facetime/welcome/mac
+contacts	Contacts	Address Book	Communication	next	macOS	com.apple.AddressBook	14.0	-	https://support.apple.com/guide/contacts/welcome/mac
+maps	Maps	Apple Maps	Travel	next	macOS	com.apple.Maps	3.0	-	https://support.apple.com/guide/maps/welcome/mac
+photos	Photos	Apple Photos	Media	next	macOS	com.apple.Photos	11.0	-	https://support.apple.com/guide/photos/welcome/mac
+music	Music	Apple Music	Media	transfer	macOS	com.apple.Music	1.6.6	-	https://support.apple.com/guide/music/welcome/mac
+podcasts	Podcasts	Apple Podcasts	Media	transfer	macOS	com.apple.podcasts	1.1.0	-	https://support.apple.com/guide/podcasts/welcome/mac
+books	Books	Apple Books	Media	transfer	macOS	com.apple.iBooksX	8.5	-	https://support.apple.com/guide/books/welcome/mac
+quicktime-player	QuickTime Player	QuickTime	Media	next	macOS	com.apple.QuickTimePlayerX	10.5	-	https://support.apple.com/guide/quicktime-player/welcome/mac
+freeform	Freeform	Apple Freeform	Design	transfer	macOS	com.apple.freeform	4.5	-	https://support.apple.com/guide/freeform/welcome/mac
+voice-memos	Voice Memos	VoiceMemos	Media	transfer	macOS	com.apple.VoiceMemos	3.2	-	https://support.apple.com/guide/voice-memos/welcome/mac
+calculator	Calculator	Apple Calculator	Utilities	transfer	macOS	com.apple.calculator	12.0	-	https://support.apple.com/guide/calculator/welcome/mac
+dictionary	Dictionary	Apple Dictionary	Writing	transfer	macOS	com.apple.Dictionary	2.3.0	-	https://support.apple.com/guide/dictionary/welcome/mac
+font-book	Font Book	FontBook	Design	transfer	macOS	com.apple.FontBook	11.0	-	https://support.apple.com/guide/font-book/welcome/mac
+stickies	Stickies	Apple Stickies	Writing	transfer	macOS	com.apple.Stickies	10.3	-	https://support.apple.com/guide/stickies/welcome/mac
+shortcuts	Shortcuts	Apple Shortcuts	Utilities	transfer	macOS	com.apple.shortcuts	7.0	-	https://support.apple.com/guide/shortcuts-mac/welcome/mac
+system-settings	System Settings	System Preferences	Utilities	transfer	macOS	com.apple.systempreferences	15.0	-	https://support.apple.com/guide/mac-help/apps-on-your-mac-mchl110b00b7/mac
+slack	Slack	Slack Desktop	Communication	pilot	cask	com.tinyspeck.slackmacgap	4.53.304	36143	https://slack.com/help/articles/201457107-Send-schedule-and-draft-messages
+codex-app	Codex	OpenAI Codex	Development	pilot	deprecated	com.openai.codex	26.623.141536	2746	https://developers.openai.com/codex/app/features/
+google-chrome	Google Chrome	Chrome	Web	next	cask	com.google.Chrome	159.0.8154.59	128203	https://support.google.com/chrome/
+visual-studio-code	Visual Studio Code	VS Code	Development	next	cask	com.microsoft.VSCode	1.151.0	174659	https://code.visualstudio.com/docs
+microsoft-word	Microsoft Word	Word	Writing	transfer	cask	com.microsoft.Word	16.115.26112915	6924	https://support.microsoft.com/en-us/word
+microsoft-excel	Microsoft Excel	Excel	Planning	transfer	cask	com.microsoft.Excel	16.115.26112915	6250	https://support.microsoft.com/en-us/excel
+microsoft-powerpoint	Microsoft PowerPoint	PowerPoint	Design	transfer	cask	com.microsoft.Powerpoint	16.115.26112915	5350	https://support.microsoft.com/en-us/powerpoint
+microsoft-outlook	Microsoft Outlook	Outlook	Communication	transfer	cask	com.microsoft.Outlook	16.115.26110837	3920	https://support.microsoft.com/en-us/outlook
+microsoft-teams	Microsoft Teams	Teams	Communication	transfer	cask	com.microsoft.teams2	26304.1206.5384.1209	13211	https://support.microsoft.com/en-us/teams
+zoom	Zoom Workplace	Zoom	Communication	transfer	cask	us.zoom.xos	7.2.5.90525	17241	https://support.zoom.com/
+notion	Notion	Notion Desktop	Writing	transfer	cask	notion.id	7.48.0	30581	https://www.notion.com/help
+obsidian	Obsidian	Obsidian Notes	Writing	next	cask	md.obsidian	1.15.1	64973	https://help.obsidian.md/
+figma	Figma	Figma Desktop	Design	transfer	cask	com.figma.Desktop	126.12.8	18353	https://help.figma.com/hc/en-us
+github	GitHub Desktop	GitHub	Development	transfer	cask	com.github.GitHubClient	4.0.0-0f104a18	27490	https://docs.github.com/en/desktop
+discord	Discord	Discord Desktop	Communication	next	cask	com.hnc.Discord	0.0.428	57817	https://support.discord.com/hc/en-us
+spotify	Spotify	Spotify Music	Media	transfer	cask	com.spotify.client	1.3.13.2972	52718	https://support.spotify.com/
+firefox	Firefox	Mozilla Firefox	Web	next	cask	org.mozilla.firefox	162.0.1	74559	https://support.mozilla.org/en-US/products/firefox
+lm-studio	LM Studio	LMStudio	Development	transfer	cask	ai.elementlabs.lmstudio	0.4.31,1	27880	https://lmstudio.ai/docs
+whatsapp	WhatsApp	WhatsApp Desktop	Communication	transfer	cask	net.whatsapp.WhatsApp	27.1.14	49699	https://faq.whatsapp.com/
+telegram-desktop	Telegram Desktop	Telegram	Communication	transfer	cask	com.tdesktop.Telegram	7.5.3	6421	https://telegram.org/faq
+signal	Signal	Signal Desktop	Communication	transfer	cask	org.whispersystems.signal-desktop	8.38.0	17388	https://support.signal.org/hc/en-us
+thunderbird	Thunderbird	Mozilla Thunderbird	Communication	transfer	cask	org.mozilla.thunderbird	162.0	9142	https://support.mozilla.org/en-US/products/thunderbird
+readdle-spark	Spark	Spark Mail	Communication	transfer	cask	com.readdle.SparkDesktop	3.33.3.141967	1865	https://sparkmailapp.com/help
+linear	Linear	Linear Desktop	Planning	transfer	cask	com.linear	1.32.10	3667	https://linear.app/docs
+asana	Asana	Asana Desktop	Planning	transfer	cask	com.electron.asana	2.12.1	1055	https://help.asana.com/
+notion-calendar	Notion Calendar	Cron	Planning	transfer	cask	com.cron.electron	1.144.0	1796	https://www.notion.com/help/category/notion-calendar
+todoist-app	Todoist	Todoist Desktop	Planning	transfer	cask	com.todoist.mac.Todoist	9.37.0	2940	https://www.todoist.com/help
+joplin	Joplin	Joplin Desktop	Writing	transfer	cask	net.cozic.joplin-desktop	3.7.24	2858	https://joplinapp.org/help/
+logseq	Logseq	Logseq Desktop	Writing	transfer	cask	com.logseq.logseq	2.0.4	2031	https://docs.logseq.com/
+zotero	Zotero	Zotero Desktop	Writing	transfer	cask	org.zotero.zotero	10.0.10	7806	https://www.zotero.org/support/
+anki	Anki	Anki Desktop	Learning	transfer	cask	net.ankiweb.anki	26.11	8605	https://docs.ankiweb.net/
+brave-browser	Brave Browser	Brave	Web	transfer	cask	com.brave.Browser	1.101.63.0,201.63	21358	https://support.brave.com/hc/en-us
+microsoft-edge	Microsoft Edge	Edge	Web	transfer	cask	com.microsoft.edgemac	159.0.4402.55,fbca0922-9e63-4dc1-8060-76d4e588a8ff	23109	https://support.microsoft.com/en-us/microsoft-edge
+librewolf	LibreWolf	Libre Wolf	Web	transfer	cask	io.gitlab.librewolf-community.librewolf	162.0,1	7183	https://librewolf.net/docs/faq/
+vivaldi	Vivaldi	Vivaldi Browser	Web	transfer	cask	com.vivaldi.Vivaldi	8.3.4191.57	7760	https://help.vivaldi.com/
+opera	Opera	Opera Browser	Web	transfer	cask	com.operasoftware.Opera	142.0.6098.32	5646	https://help.opera.com/en/latest/
+duckduckgo	DuckDuckGo	DuckDuckGo Browser	Web	transfer	cask	com.duckduckgo.macos.browser	1.220.0,907	6663	https://duckduckgo.com/duckduckgo-help-pages/
+zen	Zen Browser	Zen	Web	transfer	cask	app.zen-browser.zen	1.26b	15217	https://docs.zen-browser.app/
+google-drive	Google Drive	Drive for desktop	Files	transfer	cask	com.google.drivefs	135.0.1	18000	https://support.google.com/drive/answer/10838124
+dropbox	Dropbox	Dropbox Desktop	Files	transfer	cask	com.getdropbox.dropbox	282.4.9012	7729	https://help.dropbox.com/
+onedrive	OneDrive	Microsoft OneDrive	Files	transfer	cask	com.microsoft.OneDrive	26.228.1122.0003	7012	https://support.microsoft.com/en-us/onedrive
+libreoffice	LibreOffice	Libre Office	Writing	next	cask	org.libreoffice.script	26.8.3	141093	https://help.libreoffice.org/latest/en-US/text/shared/05/new_help.html
+adobe-acrobat-reader	Adobe Acrobat Reader	Acrobat Reader	Files	transfer	cask	com.adobe.Reader	26.003.22210	5056	https://helpx.adobe.com/reader.html
+calibre	calibre	calibre Library	Learning	transfer	cask	net.kovidgoyal.calibre	9.20.0	22280	https://manual.calibre-ebook.com/
+skim	Skim	Skim PDF	Files	transfer	cask	net.sourceforge.skim-app.skim	1.7.20	5720	https://skim-app.sourceforge.io/manual/
+claude	Claude	Claude Desktop	Development	next	cask	com.anthropic.claudefordesktop	19.9903.1,f254c3e77c997354f53c20415f7be138de1bcb8e	111875	https://support.claude.com/en/
+vscodium	VSCodium	VS Codium	Development	transfer	cask	com.vscodium	1.143.17232	8552	https://github.com/VSCodium/vscodium/blob/master/docs/index.md
+zed	Zed	Zed Editor	Development	transfer	cask	dev.zed.Zed	1.32.0	52192	https://zed.dev/docs/
+sublime-text	Sublime Text	Sublime	Development	transfer	cask	com.sublimetext.4	4215	13046	https://www.sublimetext.com/docs/
+coteditor	CotEditor	Cot Editor	Development	transfer	cask	com.coteditor.CotEditor	7.2.1	7379	https://coteditor.com/
+jetbrains-toolbox	JetBrains Toolbox	Toolbox	Development	transfer	cask	com.jetbrains.toolbox	3.10.1,3.10.1.90348	10437	https://www.jetbrains.com/help/toolbox-app/
+intellij-idea	IntelliJ IDEA	IntelliJ	Development	transfer	cask	com.jetbrains.intellij	2026.3.1,263.8311.190	11076	https://www.jetbrains.com/help/idea/
+pycharm	PyCharm	PyCharm Professional	Development	transfer	cask	com.jetbrains.pycharm	2026.3.1,263.8311.194	6792	https://www.jetbrains.com/help/pycharm/
+android-studio	Android Studio	AndroidStudio	Development	transfer	cask	com.google.android.studio	2026.2.3.6,rabbit3	40015	https://developer.android.com/studio/intro
+sourcetree	Sourcetree	Source Tree	Development	transfer	cask	com.torusknot.SourceTreeNotMAS	4.2.21,326	7655	https://support.atlassian.com/sourcetree/
+docker-desktop	Docker Desktop	Docker	Development	next	cask	com.docker.docker	4.103.0,249122	128391	https://docs.docker.com/desktop/use-desktop/
+postman	Postman	Postman Desktop	Development	next	cask	com.postmanlabs.mac	12.41.1	73501	https://learning.postman.com/docs/
+dbeaver-community	DBeaver Community	DBeaver	Development	transfer	cask	org.jkiss.dbeaver.core.product	26.3.0	40081	https://dbeaver.com/docs/dbeaver/
+tableplus	TablePlus	Table Plus	Development	transfer	cask	com.tinyapp.TablePlus	27.5.0,862	7704	https://docs.tableplus.com/
+db-browser-for-sqlite	DB Browser for SQLite	SQLite Browser	Development	transfer	cask	net.sourceforge.sqlitebrowser	3.13.1	7464	https://github.com/sqlitebrowser/sqlitebrowser/wiki
+blender	Blender	Blender 3D	Design	next	cask	org.blenderfoundation.blender	5.3.1	97571	https://docs.blender.org/manual/en/latest/editors/outliner/introduction.html
+gimp	GIMP	GNU Image Manipulation Program	Design	transfer	cask	org.gimp.gimp-3.2	3.2.8	13724	https://docs.gimp.org/
+inkscape	Inkscape	Inkscape Editor	Design	transfer	cask	org.inkscape.Inkscape	1.4.4	12159	https://inkscape.org/
+drawio	draw.io	diagrams.net	Design	transfer	cask	com.jgraph.drawio.desktop	32.8.8	27877	https://www.drawio.com/doc/
+canva	Canva	Canva Desktop	Design	transfer	cask	com.canva.CanvaDesktop	1.130.0	1210	https://www.canva.com/help/
+krita	Krita	Krita Studio	Design	transfer	cask	org.krita	5.3.5	3870	https://docs.krita.org/en/
+audacity	Audacity	Audacity Editor	Media	transfer	cask	org.audacityteam.audacity4	4.0.2	10799	https://manual.audacityteam.org/
+vlc	VLC	VLC Media Player	Media	transfer	cask	org.videolan.vlc	3.0.24	31053	https://docs.videolan.me/vlc-user/
+iina	IINA	IINA Player	Media	transfer	cask	com.colliderli.iina	1.5.2	30888	https://github.com/iina/iina/wiki
+obs	OBS Studio	OBS	Media	transfer	cask	com.obsproject.obs-studio	33.0.3	28053	https://obsproject.com/kb/
+handbrake-app	HandBrake	Hand Brake	Media	transfer	cask	fr.handbrake.HandBrake	1.11.2	4200	https://handbrake.fr/docs/
+raycast	Raycast	Raycast Launcher	Utilities	transfer	cask	com.raycast.macos	2.17.0.0	37728	https://manual.raycast.com/
+alfred	Alfred	Alfred Launcher	Utilities	transfer	cask	com.runningwithcrayons.Alfred	6.0.6,3247	16073	https://www.alfredapp.com/help/
+rectangle	Rectangle	Rectangle App	Utilities	transfer	cask	com.knollsoft.Rectangle	2.0.5	37206	https://github.com/rxhanson/Rectangle
+keka	Keka	Keka Archiver	Files	transfer	cask	com.aone.keka	1.6.8	11359	https://github.com/aonez/Keka/wiki

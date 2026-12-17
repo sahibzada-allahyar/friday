@@ -1,0 +1,9 @@
+{"duration":13900,"pace":2,"cloud":false,"acoustic":true,"events":[
+{"at":120,"text":"keep clicking the blue square for 16 seconds"},
+{"at":1150,"control":"mic-trial"},
+{"at":3080,"control":"speak-slow"},
+{"at":5400,"control":"speak-fast"},
+{"at":7800,"control":"speak-stop"},
+{"at":9520,"control":"end-mic"},
+{"at":10000,"control":"sample"},
+{"at":13500,"control":"sample"}]}

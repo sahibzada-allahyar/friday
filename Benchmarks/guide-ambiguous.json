@@ -1,0 +1,19 @@
+{
+  "duration": 5600,
+  "pace": 2,
+  "cloud": false,
+  "events": [
+    {
+      "at": 2300,
+      "text": "Where can I select? Point to the control. Do not click anything."
+    },
+    {
+      "at": 3550,
+      "text": "Change the background of the text to green"
+    },
+    {
+      "at": 4550,
+      "text": "Clear the drawings"
+    }
+  ]
+}

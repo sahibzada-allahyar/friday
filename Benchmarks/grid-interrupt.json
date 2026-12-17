@@ -1,0 +1,19 @@
+{
+  "duration": 12000, "pace": 2, "events": [
+    {"at": 100, "text": "keep clicking the blue square for 15 seconds"},
+    {"at": 2900, "control": "escape"},
+    {"at": 4080, "control": "escape"},
+    {"at": 4450, "control": "sample"},
+    {"at": 4750, "control": "escape"},
+    {"at": 5050, "control": "sample"},
+    {"at": 5400, "text": "keep clicking the blue square for 10 seconds"},
+    {"at": 6530, "control": "takeover"},
+    {"at": 7020, "control": "sample"},
+    {"at": 7500, "text": "keep clicking the blue square for 5 seconds"},
+    {"at": 8650, "text": "Stop now"},
+    {"at": 8920, "control": "sample"},
+    {"at": 9200, "text": "keep clicking the blue square for 4 seconds"},
+    {"at": 10200, "control": "stop"},
+    {"at": 11300, "control": "sample"}
+  ]
+}

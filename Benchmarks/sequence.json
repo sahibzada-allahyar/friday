@@ -1,0 +1,16 @@
+{
+  "duration": 8400,
+  "pace": 2,
+  "cloud": true,
+  "shareSequence": true,
+  "events": [
+    {
+      "at": 250,
+      "text": "Watch for three changes to the four-digit number in the upper right. Which number was visible immediately after the first change? Give the four digits only."
+    },
+    {
+      "at": 8210,
+      "control": "sample"
+    }
+  ]
+}

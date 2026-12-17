@@ -1,0 +1,1 @@
+{"cloud":true,"duration":17300,"pace":2,"events":[{"at":100,"text":"Watch the four digit code in the upper right of the notebook for 6 seconds. Wait for two changes, then put only the latest four digits in the currently focused empty text area. Finish after typing once."},{"at":6800,"control":"sample"},{"at":16600,"control":"sample"}]}

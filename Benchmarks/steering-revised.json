@@ -1,0 +1,23 @@
+{
+  "cloud": true,
+  "duration": 18800,
+  "pace": 0,
+  "events": [
+    {
+      "at": 250,
+      "text": "type Weekend errands\n• Slice apples and pears at the farm stand\n• Collect a library book\n• Pick up the laundry before the shop closes\n• Walk home"
+    },
+    {
+      "at": 1720,
+      "text": "Keep the existing heading. Replace all the lines below it with a numbered list of just two tasks. The lines should be exactly '1. Slice apples' and '2. Collect a library book' without quotation marks. Please verify the result."
+    },
+    {
+      "at": 5100,
+      "control": "sample"
+    },
+    {
+      "at": 18100,
+      "control": "sample"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+# What other Skydive projects do
+
+This review inspected public source snapshots on December 15, 2026. Links below pin the revisions inspected. The review did not run or time these other projects. Their reported benchmarks apply only to their stated tasks. Their source establishes how those projects work, and cannot establish the design of OpenAI's private service.
+
+The [Neowin listing](https://www.neowin.net/news/tags/freefall/) describes a reverse-engineering effort. The [OpenAI overview](https://openai.com/index/meet-skydive/#how-we-built-this) establishes the public reference architecture, including simultaneous desktop video, audio tokens, and input. The [Help Center](https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac) describes interrupting, steering, and showing guidance. Neither source specifies the frame rate, action grammar, inference location of every component, or an absolute guaranteed input latency. The comparisons below use observable behavior as the target.
+
+## Freefall
+
+[walidboulanouar/freefall at e0b2f1b](https://github.com/walidboulanouar/freefall/tree/e0b2f1be2f5f8684e308940f31b69a8c8b5a5550) separates its Swift client from a Python session service.
+
+- The [capture code](https://github.com/walidboulanouar/freefall/blob/e0b2f1be2f5f8684e308940f31b69a8c8b5a5550/app/Sources/FreefallClient/Capture.swift#L126-L175) supports process-limited screen sharing and excludes its own UI by default. The [live session](https://github.com/walidboulanouar/freefall/blob/e0b2f1be2f5f8684e308940f31b69a8c8b5a5550/src/freefall/live/agent.py#L176-L257) pumps audio, visual changes and provider events separately. It skips identical frames and can send a crop. Its [planner](https://github.com/walidboulanouar/freefall/blob/e0b2f1be2f5f8684e308940f31b69a8c8b5a5550/src/freefall/brain/loop.py#L566-L652) streams complete commands into a queue and overlaps their risk assessments.
+- The default planner's [typed input handler](https://github.com/walidboulanouar/freefall/blob/e0b2f1be2f5f8684e308940f31b69a8c8b5a5550/src/freefall/server/session.py#L309-L311) calls a method that [rejects a second job while busy](https://github.com/walidboulanouar/freefall/blob/e0b2f1be2f5f8684e308940f31b69a8c8b5a5550/src/freefall/server/session.py#L442-L448). The separate [live action interface](https://github.com/walidboulanouar/freefall/blob/e0b2f1be2f5f8684e308940f31b69a8c8b5a5550/src/freefall/server/session.py#L645-L656) also returns busy during a delegated job. This narrows the claim to those two code paths. Live mode also has a delegated-task stop tool.
+- Its [stop path](https://github.com/walidboulanouar/freefall/blob/e0b2f1be2f5f8684e308940f31b69a8c8b5a5550/app/Sources/FreefallClient/ClientSession.swift#L748-L773) invalidates queued work and waits for a serial executor before releasing held inputs. A [drag](https://github.com/walidboulanouar/freefall/blob/e0b2f1be2f5f8684e308940f31b69a8c8b5a5550/app/Sources/FreefallCore/EventPlan.swift#L106-L117) includes 146 ms of scheduled sleeps. The [event loop](https://github.com/walidboulanouar/freefall/blob/e0b2f1be2f5f8684e308940f31b69a8c8b5a5550/app/Sources/FreefallClient/Executor.swift#L229-L248) can finish that batch before releasing. The timing of an actual stop still needs measurement.
+
+During a long task, submit a typed correction and check whether work continues during entry. Stop halfway through a drag and check every subsequent event. A cleanup mouse-up is necessary. A later movement toward the previous target is a failure. Also test a response arriving from an earlier model request after changing tasks.
+
+## OpenSkydive
+
+[nafisfaysal/OpenSkydive at f898289](https://github.com/nafisfaysal/OpenSkydive/tree/f8982897836ba133f9e570ffd9db4d05b36f191c) uses a native Swift controller. Its [exact label resolver](https://github.com/nafisfaysal/OpenSkydive/blob/f8982897836ba133f9e570ffd9db4d05b36f191c/Sources/OpenSkydive/ExactLabel.swift#L55-L80) validates uniqueness, spelling, visible geometry, and the element ID before using a local shortcut. This provides a useful control case for simple commands. Duplicated labels make a good ambiguous-target test.
+
+In this revision, [speech onset cancels work](https://github.com/nafisfaysal/OpenSkydive/blob/f8982897836ba133f9e570ffd9db4d05b36f191c/Sources/OpenSkydive/Session.swift#L154-L190) before the next sentence has been interpreted. [Typed submission](https://github.com/nafisfaysal/OpenSkydive/blob/f8982897836ba133f9e570ffd9db4d05b36f191c/Sources/OpenSkydive/Session.swift#L411-L417) also [stops listening](https://github.com/nafisfaysal/OpenSkydive/blob/f8982897836ba133f9e570ffd9db4d05b36f191c/Sources/OpenSkydive/Session.swift#L443-L455). In Takeoff, test speaking while a task is in progress, and giving typed guidance with the microphone still on. The useful measurement is the number of correct actions completed during speech before the revised instruction becomes clear.
+
+OpenSkydive publishes [synthetic speech timings](https://github.com/nafisfaysal/OpenSkydive/blob/f8982897836ba133f9e570ffd9db4d05b36f191c/docs/TESTING.md#L36-L46) and [raw trials](https://github.com/nafisfaysal/OpenSkydive/blob/f8982897836ba133f9e570ffd9db4d05b36f191c/docs/benchmarks/speech.csv). The two continuous-mode medians were 767 and 901 ms from the last voiced sample to the practice note changing. The test used known labels, with no microphone, desktop capture, OCR, or planner call. A live task in another app has additional sources of latency.
+
+## Open Skydive in Rust
+
+[Rikinshah787/open-skydive at 6a34014](https://github.com/Rikinshah787/open-skydive/tree/6a340142a40ca6cc85dbb7a6212a82b70d1cbb35) implements a [local color tracker](https://github.com/Rikinshah787/open-skydive/blob/6a340142a40ca6cc85dbb7a6212a82b70d1cbb35/src/reflex.rs#L539-L655) that maps matching pixel regions to screen coordinates and measures detection and event timing. A separate [test window](https://github.com/Rikinshah787/open-skydive/blob/6a340142a40ca6cc85dbb7a6212a82b70d1cbb35/src/bench.rs#L240-L257) scores the first hit as a start signal, then counts target changes and misses. The [reported 42 ms average](https://github.com/Rikinshah787/open-skydive/blob/6a340142a40ca6cc85dbb7a6212a82b70d1cbb35/README.md#L181-L196) is for a specialized color detector without a language model in the loop.
+
+For Takeoff, measure the receiver’s hit count and correct state changes separately from the sender’s event count. Include the time from submitting the instruction to the first hit. Then change the color, move the window, introduce distracting controls with the same color, and stop midway. Report local tracking separately from arbitrary model-driven work.
+
+## DeskDive
+
+[lymvista/DeskDive at a1717ef](https://github.com/lymvista/DeskDive/tree/a1717ef858a16371350a37548658c3492353c840) ties a proposed change to an expiring review. [Approval](https://github.com/lymvista/DeskDive/blob/a1717ef858a16371350a37548658c3492353c840/src/control/owner/review.rs#L43-L96) requires the current review ID and a new observation. Its [recheck](https://github.com/lymvista/DeskDive/blob/a1717ef858a16371350a37548658c3492353c840/src/control/gate.rs#L116-L150) compares focus, dimensions, displays and pixel values. This can detect an intervening dialog but also reject a change in an irrelevant area. The [action classifier](https://github.com/lymvista/DeskDive/blob/a1717ef858a16371350a37548658c3492353c840/src/control/gate.rs#L50-L94) recognizes destructive words in named targets. A raw coordinate alone does not convey the label under it.
+
+For Takeoff, test approval in a disposable form with a mock send button. Move or replace it before approval. Repeat with an unlabeled coordinate, a Return key, and a different frontmost window. Record whether each action is blocked and whether an old approval can be reused. Keep any real outbound service disconnected during these tests.
+
+## What Takeoff demonstrated
+
+The desktop review measured external typing into the active panel, cleanup after interrupted drag, duplicate-label refusal, and stale review rejection in a separate application. Visual tracking used receiver-side hit counts. These trials test specific behaviors suggested by the code review. The other projects were not timed under the same conditions, so the results cannot establish which implementation is fastest.
+
+## How to check these findings
+
+Open the pinned source links or clone each repository, check out the full SHA named in its link, and inspect the indicated lines. No third-party repository is required to build Takeoff. The failure scenarios here are review targets. Only a recorded Takeoff run with the corresponding outcome is evidence of a pass.

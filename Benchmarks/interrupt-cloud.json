@@ -1,0 +1,1 @@
+{"cloud":true,"duration":7600,"pace":2,"events":[{"at":100,"text":"Read the 4 digit code and put it in this notebook."},{"at":350,"text":"type Revised"},{"at":1700,"text":"Add a new sentence to the end of the note with the current code and the draft number."},{"at":1980,"control":"stop"},{"at":7350,"control":"sample"}]}

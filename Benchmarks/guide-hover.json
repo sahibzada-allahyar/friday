@@ -1,0 +1,15 @@
+{
+  "duration": 6400,
+  "pace": 2,
+  "cloud": false,
+  "events": [
+    {"at": 1000, "steps": ["move 212 169"]},
+    {"at": 1900, "control": "proof"},
+    {"at": 2350, "text": "Where can I pin this? Mark the button with an arrow. Do not press it."},
+    {"at": 3250, "control": "proof"},
+    {"at": 3850, "text": "Change the background of the text to green"},
+    {"at": 4400, "control": "proof"},
+    {"at": 4900, "text": "Click it"},
+    {"at": 5730, "control": "proof"}
+  ]
+}

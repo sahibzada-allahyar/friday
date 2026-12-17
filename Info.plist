@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>org.takeoff.desktop</string>
+<key>CFBundleExecutable</key><string>FRIDAY</string>
+<key>CFBundleIconFile</key><string>Takeoff</string>
+<key>CFBundleName</key><string>FRIDAY</string>
+<key>CFBundleDisplayName</key><string>FRIDAY</string>
+<key>CFBundleShortVersionString</key><string>0.1.0</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>LSMinimumSystemVersion</key><string>26.0</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSPrincipalClass</key><string>NSApplication</string>
+<key>NSMicrophoneUsageDescription</key><string>FRIDAY transcribes spoken instructions locally while the microphone is on.</string>
+<key>NSSpeechRecognitionUsageDescription</key><string>FRIDAY uses Apple’s on-device transcriber for voice commands.</string>
+<key>NSScreenCaptureUsageDescription</key><string>FRIDAY uses screen frames to find controls, follow visual changes, and guide you.</string>
+</dict></plist>

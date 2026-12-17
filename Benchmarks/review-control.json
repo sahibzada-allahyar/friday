@@ -1,0 +1,29 @@
+{
+  "duration": 22000,
+  "pace": 0,
+  "events": [
+    {"at":180,"text":"type Agenda 012345678901234567890123456789 LAST-OLD"},
+    {"at":840,"text":"type •revised 🗒️ "},
+    {"at":1650,"text":"type a bus stop sign"},
+    {"at":2490,"steps":["wait 1800","type LATE"]},
+    {"at":2690,"text":"Stop"},
+    {"at":4700,"steps":["hold 1200 left","type LATE KEY"]},
+    {"at":5040,"control":"takeover"},
+    {"at":5780,"steps":["drag 70 881 668 881"]},
+    {"at":6250,"control":"stop"},
+    {"at":7000,"steps":["drag 70 881 668 881"]},
+    {"at":8200,"steps":["move 850 596","scroll -420"]},
+    {"at":9300,"text":"show me Pin"},
+    {"at":9750,"text":"clear drawings"},
+    {"at":10000,"text":"click Select"},
+    {"at":10900,"text":"click Send"},
+    {"at":13200,"control":"sample"},
+    {"at":13350,"text":"type Draft"},
+    {"at":14100,"text":"press cmd+a"},
+    {"at":14600,"text":"type REPLACED"},
+    {"at":15450,"steps":["wait 4200","type LATE ESCAPE"]},
+    {"at":15600,"control":"escape"},
+    {"at":16430,"control":"escape"},
+    {"at":21960,"control":"sample"}
+  ]
+}

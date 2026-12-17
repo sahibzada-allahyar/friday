@@ -1,0 +1,29 @@
+{
+  "duration": 18500,
+  "panelStops": true,
+  "panelSessionClick": true,
+  "pace": 0,
+  "events": [
+    {"at":100,"text":"type Meeting agenda version one moving into sections line items and tasks STALE"},
+    {"at":600,"control":"focus"},
+    {"at":1430,"control":"snapshot"},
+    {"at":1960,"control":"sample"},
+    {"at":2510,"control":"focus"},
+    {"at":3270,"control":"snapshot"},
+    {"at":3750,"control":"sample"},
+    {"at":4040,"steps":["wait 1300","type OLDKEY"]},
+    {"at":5020,"control":"sample"},
+    {"at":5620,"steps":["wait 1300","type OLDMOUSE"]},
+    {"at":6650,"control":"sample"},
+    {"at":7660,"steps":["wait 1650","type OLDESC"]},
+    {"at":8450,"control":"sample"},
+    {"at":10840,"control":"sample"},
+    {"at":11200,"steps":["wait 2200","type LATEESC"]},
+    {"at":11600,"control":"focus"},
+    {"at":12950,"control":"snapshot"},
+    {"at":14000,"control":"sample"},
+    {"at":14300,"steps":["wait 1900","type LATEBUTTON"]},
+    {"at":15100,"control":"snapshot"},
+    {"at":17900,"control":"sample"}
+  ]
+}

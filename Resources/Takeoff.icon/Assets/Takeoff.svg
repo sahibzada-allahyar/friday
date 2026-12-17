@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1180 1180">
+  <defs>
+    <linearGradient id="spectrum" gradientUnits="userSpaceOnUse" x1="196" y1="820" x2="981" y2="820">
+      <stop stop-color="#40F9DE"/>
+      <stop offset=".17" stop-color="#00DEF3"/>
+      <stop offset=".34" stop-color="#10AAFF"/>
+      <stop offset=".50" stop-color="#345BFF"/>
+      <stop offset=".65" stop-color="#8453FC"/>
+      <stop offset=".84" stop-color="#CF71FB"/>
+      <stop offset="1" stop-color="#FF87D6"/>
+    </linearGradient>
+    <radialGradient id="fold" gradientUnits="userSpaceOnUse" cx="594" cy="447" r="336">
+      <stop stop-color="#2426FC" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#3928E9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lens" gradientUnits="userSpaceOnUse" x1="503" y1="379" x2="669" y2="453">
+      <stop stop-color="#0066FF"/>
+      <stop offset=".62" stop-color="#291CF1"/>
+      <stop offset="1" stop-color="#4520EF"/>
+    </linearGradient>
+    <linearGradient id="refraction" gradientUnits="userSpaceOnUse" x1="362" y1="730" x2="824" y2="730">
+      <stop stop-color="#1DEAFD"/>
+      <stop offset=".50" stop-color="#AEB5FF"/>
+      <stop offset="1" stop-color="#EF76FD"/>
+    </linearGradient>
+    <radialGradient id="light" gradientUnits="userSpaceOnUse" cx="619" cy="202" r="252">
+      <stop stop-color="#FBEFFF" stop-opacity=".95"/>
+      <stop offset=".27" stop-color="#D6BAFF" stop-opacity=".65"/>
+      <stop offset=".65" stop-color="#A599FF" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#978AFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glint" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="matrix(12 7 -50 87 447 403)">
+      <stop stop-color="white" stop-opacity=".95"/>
+      <stop offset=".48" stop-color="white" stop-opacity=".35"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="tip" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="matrix(36 -6 3 15 588 217)">
+      <stop stop-color="white"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="edge" gradientUnits="userSpaceOnUse" x1="0" y1="210" x2="0" y2="930">
+      <stop stop-color="#FFFFFF" stop-opacity=".8"/>
+      <stop offset=".21" stop-color="#FFFFFF" stop-opacity=".07"/>
+      <stop offset=".34" stop-color="#FFFFFF" stop-opacity=".8"/>
+      <stop offset=".55" stop-color="#FFFFFF" stop-opacity=".07"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity=".28"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#spectrum)" d="M596 202C558 202 536 236 509 279C411 435 246 717 207 817C179 899 199 955 266 914C378 847 459 779 590 779C722 779 813 849 917 914C987 956 993 887 970 819C928 693 771 433 688 287C661 240 636 202 596 202Z"/>
+  <path fill="url(#fold)" d="M596 202C558 202 536 236 509 279C411 435 246 717 207 817C179 899 199 955 266 914C378 847 459 779 590 779C722 779 813 849 917 914C987 956 993 887 970 819C928 693 771 433 688 287C661 240 636 202 596 202Z"/>
+  <path fill="url(#lens)" fill-opacity=".78" d="M596 202C486 202 459 444 596 635C725 444 709 202 596 202Z"/>
+  <path fill="url(#refraction)" fill-opacity=".55" d="M596 635C544 710 451 783 364 852C444 805 506 779 590 779C674 779 751 813 823 856C735 789 648 711 596 635Z"/>
+  <path fill="url(#light)" d="M596 202C558 202 536 236 509 279C411 435 246 717 207 817C179 899 199 955 266 914C378 847 459 779 590 779C722 779 813 849 917 914C987 956 993 887 970 819C928 693 771 433 688 287C661 240 636 202 596 202Z"/>
+  <path fill="url(#edge)" d="M282 679C364 519 454 376 511 282C537 238 560 205 596 205C631 205 658 241 684 288L827 538C752 419 713 345 675 287C643 236 622 212 596 212C570 212 544 242 520 282C444 406 363 532 282 679Z"/>
+  <path fill="url(#glint)" d="M509 279C411 435 246 717 207 817L510 710Z"/>
+  <path fill="url(#tip)" d="M596 202C558 202 536 236 509 279L688 287C661 240 636 202 596 202Z"/>
+</svg>
